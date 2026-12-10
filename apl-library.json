@@ -3,7 +3,7 @@
  "package": "reedsolo",
  "version": "1.0.0",
  "title": "مكتبة reedsolo للغة APL",
- "description": "مكتبة reedsolo للغة APL. كلمات عربية للغة APL تلف حزمة reedsolo.",
+ "description": "ترميز ريد-سولومون لتصحيح الأخطاء بأسماء عربية: التشفير وفكّه.",
  "entry": "reedsolo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
